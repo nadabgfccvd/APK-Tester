@@ -2342,156 +2342,156 @@
     "flakiness": {
       "targets": {
         "compat-nightly": {
-          "cv": 0.0063,
+          "cv": 0.4916,
           "durations_s": [
-            0.052,
-            0.053,
-            0.052
+            0.054,
+            0.139,
+            0.053
           ],
           "skipped": null
         },
         "fixture-pack:dry-run": {
-          "cv": 0.0054,
+          "cv": 0.009,
           "durations_s": [
-            0.053,
-            0.053,
-            0.053
+            0.06,
+            0.06,
+            0.061
           ]
         },
         "fixture-pack:selftest": {
-          "cv": 0.0049,
+          "cv": 0.0268,
           "durations_s": [
-            0.89,
-            0.881,
-            0.881
+            0.929,
+            0.99,
+            0.975
           ]
         },
         "gen-arsc-stress": {
-          "cv": 0.0024,
+          "cv": 0.0089,
           "durations_s": [
-            2.766,
-            2.782,
-            2.774
+            2.762,
+            2.819,
+            2.772
           ]
         },
         "gen-assets": {
-          "cv": 0.007,
+          "cv": 0.0203,
           "durations_s": [
-            0.047,
-            0.046,
+            0.048,
+            0.048,
             0.046
           ]
         },
         "gen-audio": {
-          "cv": 0.0075,
+          "cv": 0.0082,
           "durations_s": [
-            0.413,
-            0.408,
-            0.405
+            0.401,
+            0.409,
+            0.406
           ]
         },
         "gen-bulk": {
-          "cv": 0.001,
+          "cv": 0.0586,
           "durations_s": [
             0.186,
             0.186,
-            0.186
+            0.21
           ]
         },
         "gen-buttons": {
-          "cv": 0.0075,
+          "cv": 0.0282,
           "durations_s": [
-            0.046,
-            0.046,
-            0.046
+            0.048,
+            0.051,
+            0.051
           ]
         },
         "gen-dex-stress": {
-          "cv": 0.0092,
+          "cv": 0.0432,
           "durations_s": [
-            0.186,
-            0.184,
+            0.191,
+            0.207,
             0.188
           ]
         },
         "gen-engine-fixtures": {
-          "cv": 0.0109,
+          "cv": 0.2101,
           "durations_s": [
-            0.067,
-            0.065,
-            0.065
+            0.106,
+            0.11,
+            0.066
           ]
         },
         "gen-flagship-manifest": {
-          "cv": 0.0006,
+          "cv": 0.0113,
           "durations_s": [
-            0.082,
+            0.083,
+            0.086,
+            0.084
+          ]
+        },
+        "gen-icons": {
+          "cv": 0.0045,
+          "durations_s": [
+            0.182,
+            0.18,
+            0.182
+          ]
+        },
+        "gen-ladder": {
+          "cv": 0.0079,
+          "durations_s": [
+            0.046,
+            0.047,
+            0.047
+          ]
+        },
+        "gen-meshes": {
+          "cv": 0.0088,
+          "durations_s": [
+            0.058,
+            0.059,
+            0.058
+          ]
+        },
+        "gen-shaders": {
+          "cv": 0.0028,
+          "durations_s": [
+            0.359,
+            0.36,
+            0.361
+          ]
+        },
+        "gen-strings": {
+          "cv": 0.0474,
+          "durations_s": [
+            0.129,
+            0.144,
+            0.132
+          ]
+        },
+        "gen-textures": {
+          "cv": 0.006,
+          "durations_s": [
+            0.083,
             0.082,
             0.082
           ]
         },
-        "gen-icons": {
-          "cv": 0.0025,
-          "durations_s": [
-            0.181,
-            0.18,
-            0.18
-          ]
-        },
-        "gen-ladder": {
-          "cv": 0.0071,
-          "durations_s": [
-            0.045,
-            0.045,
-            0.045
-          ]
-        },
-        "gen-meshes": {
-          "cv": 0.0014,
-          "durations_s": [
-            0.055,
-            0.056,
-            0.055
-          ]
-        },
-        "gen-shaders": {
-          "cv": 0.0047,
-          "durations_s": [
-            0.361,
-            0.357,
-            0.36
-          ]
-        },
-        "gen-strings": {
-          "cv": 0.0021,
-          "durations_s": [
-            0.124,
-            0.125,
-            0.125
-          ]
-        },
-        "gen-textures": {
-          "cv": 0.0051,
-          "durations_s": [
-            0.083,
-            0.082,
-            0.083
-          ]
-        },
         "gen-torture-contracts": {
-          "cv": 0.0025,
+          "cv": 0.002,
           "durations_s": [
-            2.139,
             2.128,
-            2.128
+            2.118,
+            2.125
           ]
         },
         "gen-trap-manifest": {
-          "cv": 0.0117,
+          "cv": 0.0119,
           "durations_s": [
             0.045,
-            0.044,
-            0.044
+            0.046,
+            0.046
           ]
         }
       }
@@ -2499,7 +2499,7 @@
     "governance": {
       "bot_since_sha": "b212b248a04bbd36f949df34df411c12571c9180",
       "labels_count": 35,
-      "last_audited_sha": "803ccb67bb1ad9a4a2548eb75aaa7729075b3d8b",
+      "last_audited_sha": "044c2860f124c0046139b139c388d1c01bbc5a12",
       "milestones_ok": true
     },
     "locale_sync": {
@@ -3594,22 +3594,6 @@
     },
     "size_drift": {
       "samples": [
-        {
-          "categories": {
-            "arsc": 1388356,
-            "audio": 151497864,
-            "dex": 1089440,
-            "locales": 9130,
-            "meshes": 221282589,
-            "other": 369721544,
-            "resources": 871244,
-            "shaders": 2544034,
-            "so": 977960,
-            "textures": 207111600
-          },
-          "date": "2026-10-27T17:45:46Z",
-          "total_bytes": 956493761
-        },
         {
           "categories": {
             "arsc": 1388356,
@@ -5033,6 +5017,22 @@
           },
           "date": "2026-12-02T01:45:27Z",
           "total_bytes": 956493761
+        },
+        {
+          "categories": {
+            "arsc": 1388356,
+            "audio": 151497864,
+            "dex": 1089440,
+            "locales": 9130,
+            "meshes": 221282589,
+            "other": 369721544,
+            "resources": 871244,
+            "shaders": 2544034,
+            "so": 977960,
+            "textures": 207111600
+          },
+          "date": "2026-12-03T06:41:45Z",
+          "total_bytes": 956493761
         }
       ]
     }
@@ -5063,17 +5063,6 @@
   },
   "open_issues": {},
   "runs": [
-    {
-      "checks_ran": 11,
-      "date": "2026-11-17T15:43:53Z",
-      "findings_count": {
-        "drift": 0,
-        "flaky": 0,
-        "info": 1,
-        "new": 0,
-        "regression": 0
-      }
-    },
     {
       "checks_ran": 11,
       "date": "2026-11-18T00:46:48Z",
@@ -5392,8 +5381,19 @@
         "new": 0,
         "regression": 0
       }
+    },
+    {
+      "checks_ran": 11,
+      "date": "2026-12-03T06:41:45Z",
+      "findings_count": {
+        "drift": 0,
+        "flaky": 0,
+        "info": 1,
+        "new": 0,
+        "regression": 0
+      }
     }
   ],
   "schema_version": 1,
-  "updated": "2026-12-02T01:46:27Z"
+  "updated": "2026-12-03T06:42:46Z"
 }
